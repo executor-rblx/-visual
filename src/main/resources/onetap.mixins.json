@@ -1,0 +1,46 @@
+{
+  "required": true,
+  "package": "tech.onetap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CobWebMixin",
+    "EnderPearlEntityMixin",
+    "EntityMixin",
+    "IFireworkRocketEntityAccessor",
+    "MixinClientConnection",
+    "ScoreboardMixin",
+    "TeamMixin",
+    "TextVisitFactoryMixin"
+  ],
+  "client": [
+    "AbstractClientPlayerEntityMixin",
+    "BlockMixin",
+    "CameraMixin",
+    "ChatHudMixin",
+    "ChatInputSuggestorMixin",
+    "ChatScreenMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "FireworkRocketEntityMixin",
+    "FogMixin",
+    "GameRendererAspectMixin",
+    "GameRendererMixin",
+    "HandledScreenMixin",
+    "IHandledScreenAccessor",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "KeyboardInputMixin",
+    "KeyboardMixin",
+    "LivingEntityMixin",
+    "MinecraftClientMixin",
+    "IMinecraftClientAccessor",
+    "MouseMixin",
+    "ScreenMixin",
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

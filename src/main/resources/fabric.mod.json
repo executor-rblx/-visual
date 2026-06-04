@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "chekushka",
+	"accessWidener": "onetap.accesswidener",
+	"version": "1.0.0",
+	"name": "Чекушка Visuals",
+	"description": "first opensource visual mod",
+	"authors": [
+		"prostopasta1311"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/onetap/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"tech.onetap.Onetap"
+		]
+	},
+	"mixins": [
+		"onetap.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
